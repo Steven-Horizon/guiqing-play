@@ -54,7 +54,7 @@ footer{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:0;right:
 <h1>归晴 <span>漫游世界</span></h1>
 <p>从山谷出发，沿着铁道去看海。</p>
 <form id="gate"><label for="pass">试玩口令</label><div class="line"><input id="pass" type="password" autocomplete="off" enterkeyhint="go" autocapitalize="none" spellcheck="false" placeholder="输入朋友发来的口令" required maxlength="72"><button id="eye" type="button" aria-label="显示口令">显示</button></div>
-<button id="go">进入山谷　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 7.0 MB。</output></form>
+<button id="go">进入山谷　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 7.3 MB。</output></form>
 </main>
 <footer>归晴　·　漫游世界</footer>
 <script>
@@ -66,7 +66,7 @@ el('gate').onsubmit=async e=>{
  go.disabled=true;message.className='';message.textContent='正在载入山谷…'
  try{
   if(!window.crypto?.subtle)throw Error('请用系统浏览器通过 HTTPS 打开链接。')
-  const resp=await fetch('./valley.bin?v=3469e4c003b1',{credentials:'omit'})
+  const resp=await fetch('./valley.bin?v=0d0cb5113118',{credentials:'omit'})
   if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
   const pack=new Uint8Array(await resp.arrayBuffer())
   const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(keybox.value.trim().replace(/[\s-]/g,'').toUpperCase()),'PBKDF2',false,['deriveKey'])
