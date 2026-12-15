@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#b4dae5"><meta name="referrer" content="no-referrer">
+<title>归晴 · 自由世界</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:linear-gradient(#94c7df 0%,#d6e7df 40%,#ffe5b7 76%);color:#133f37;font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif;padding:22px 16px 50px}
+.land{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+main{width:min(394px,100%);box-shadow:0 20px 100px #0b342539,0 1px 0 #fff inset;border:1px solid #fff7e9bd;background:#fffdf2f5;border-radius:30px;padding:clamp(22px,5vh,34px) 28px 22px}
+.top{display:flex;align-items:center;justify-content:space-between;font-size:13px;letter-spacing:.17em;color:#426656}
+.mark{width:52px;height:52px;transform:rotate(8deg)}
+h1{font-weight:750;font-family:"Songti SC","STSong",serif;letter-spacing:.09em;font-size:clamp(50px,10vmin,72px);margin:12px 0 6px;line-height:1.17}
+h1 span{font:500 16px system-ui;letter-spacing:.13em;vertical-align:middle}
+p{margin:0 0 23px;color:#557166;font-size:14px}
+label{font-size:14px;font-weight:600}
+.line{display:flex;margin-top:7px;background:#eaf0e4;border-radius:14px;border:1px solid #d6dfcf}
+.line:focus-within{outline:2px solid #467762}
+input,button{font:inherit;cursor:pointer;border:0;color:inherit;background:transparent}
+input{padding:14px 12px;cursor:text;flex:1;min-width:0;outline:0;letter-spacing:.04em}
+#eye{padding:0 14px;font-size:14px}
+#go{display:block;width:100%;border-radius:14px;background:#174d40;color:#fff9de;line-height:1;padding:18px;margin-top:12px;font-weight:600;letter-spacing:.09em}
+#go:hover{background:#26614c}
+#go:disabled{opacity:.66}
+#message{display:block;min-height:1.6em;margin:12px 0 0;text-align:center;font-size:13px;color:#576b57}
+#message.bad{color:#ac4431}
+footer{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:0;right:0;font-size:12px;text-align:center;color:#f7f6d6;text-shadow:0 1px 5px #1e503b}
+@media(max-height:500px){main{padding:18px 24px}h1{font-size:37px;margin:0}.mark{width:36px;height:36px}.top{float:right;flex-direction:row-reverse;gap:5px}p{margin-bottom:10px}body{padding:15px}footer{display:none}}
+</style></head>
+<body>
+<svg class="land" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="tree"><path d="M-3 0L-2-81H3L5 0Z" fill="#424d39"/><path d="M-2-114L-27-72L-17-74L-37-41Q0-32 34-42L17-72L26-70Z" fill="#285946"/><path d="M-2-114L-27-72L-16-74L-37-41L-16-48L-7-64L-11-65L4-102Z" fill="#55815b"/></g>
+<path id="cloud" d="M0 0q3-32 32-27Q51-60 72-47C82-115 161-98 171-66Q214-74 216-39Q260-45 282 0Z" fill="#fff8e9"/>
+<g id="cottage"><path d="M0 0V-55L32-91L64-55V0Z" fill="#f6deaa"/><path d="M64-55H153V0H64Z" fill="#edb585"/><path d="M-10-53L30-96H125L163-53H61L30-87L0-53Z" fill="#b4563f"/><path d="M-10-53L30-96H125L132-88L31-89L0-53Z" fill="#db7852"/><path d="M23 0V-37H42V0M79-40H99V-18H79M119-40H139V-18H119M24-66H40V-50H24" fill="#436165"/></g>
+</defs>
+<circle cx="1005" cy="226" r="71" fill="#fff3cd"/>
+<use href="#cloud" transform="translate(-120 295) scale(2)"/><use href="#cloud" transform="translate(920 310) scale(.86)"/><use href="#cloud" transform="translate(420 133) scale(.61)"/>
+<path d="M0 430Q140 361 175 330L250 366L303 325L414 413L530 350L697 390L850 434L985 385L1151 252L1215 322L1336 390L1400 358V900H0" fill="#81aaba"/>
+<path d="M1050 334L1151 252L1215 322L1155 297L1119 323L1123 307Z" fill="#fff6ed"/>
+<path d="M0 355Q210 495 336 459Q477 377 712 492Q878 523 967 441Q1160 325 1400 413V900H0" fill="#709b8c"/>
+<path d="M0 480Q180 410 449 523T952 510Q1130 483 1400 397V900H0" fill="#88ae71"/>
+<path d="M0 550Q342 465 570 579Q894 660 1400 510V900H0" fill="#c4cf84"/>
+<use href="#cottage" x="278" y="554"/><use href="#tree" x="261" y="556"/><use href="#tree" transform="translate(200 558) scale(1.3)"/>
+<use href="#cottage" transform="translate(990 590) scale(.8)"/><use href="#tree" x="1140" y="581"/>
+<path d="M0 528C275 571 425 544 692 688Q1100 547 1400 508V900H0Z" fill="#77a465"/>
+<path d="M0 661Q289 533 643 671Q1050 803 1400 600V900H0" fill="#568659"/>
+<use href="#tree" transform="translate(1220 720) scale(2.1)"/><use href="#tree" transform="translate(1270 710) scale(1.6)"/><use href="#tree" transform="translate(115 705) scale(2.4)"/>
+<path d="M0 639Q295 803 700 732T1400 640V900H0" fill="#2f624f"/>
+<path d="M0 760Q420 664 800 788Q1173 821 1400 755V900H0" fill="#234c40"/>
+</svg>
+<main>
+<div class="top">山谷邮驿　/　好友试玩<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#c76b47" stroke-dasharray="3 3" stroke-width="3"/><circle cx="32" cy="32" r="24" fill="none" stroke="#c76b47" stroke-width="1.5"/><path fill="none" stroke="#c76b47" stroke-width="2" stroke-linejoin="round" d="M15 42L26 25L34 37L41 29L51 42ZM16 46H48"/><circle cx="38" cy="20" r="5" fill="#d98153"/></svg></div>
+<h1>归晴 <span>自由世界</span></h1>
+<p>从山谷出发，沿着铁道去看海。</p>
+<form id="gate"><label for="pass">试玩口令</label><div class="line"><input id="pass" type="password" autocomplete="off" enterkeyhint="go" autocapitalize="none" spellcheck="false" placeholder="输入朋友发来的口令" required maxlength="72"><button id="eye" type="button" aria-label="显示口令">显示</button></div>
+<button id="go">进入山谷　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 5.9 MB。</output></form>
+</main>
+<footer>归晴　·　自由世界</footer>
+<script>
+const el=id=>document.getElementById(id),keybox=el('pass'),message=el('message'),go=el('go')
+el('eye').onclick=()=>{let show=keybox.type==='password';keybox.type=show?'text':'password';el('eye').textContent=show?'隐藏':'显示';el('eye').setAttribute('aria-label',el('eye').textContent+'口令')}
+el('gate').onsubmit=async e=>{
+ e.preventDefault()
+ if(go.disabled)return
+ go.disabled=true;message.className='';message.textContent='正在载入山谷…'
+ try{
+  if(!window.crypto?.subtle)throw Error('请用系统浏览器通过 HTTPS 打开链接。')
+  const resp=await fetch('./valley.bin?v=dde334128527',{credentials:'omit'})
+  if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
+  const pack=new Uint8Array(await resp.arrayBuffer())
+  const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(keybox.value.trim().replace(/[\s-]/g,'').toUpperCase()),'PBKDF2',false,['deriveKey'])
+  const k=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:pack.slice(0,16),iterations:600000},secret,{name:'AES-GCM',length:256},false,['decrypt'])
+  let html
+  try{html=await crypto.subtle.decrypt({name:'AES-GCM',iv:pack.slice(16,28)},k,pack.slice(28))}
+  catch{throw Error('口令不对或文件未完整载入，请重试。')}
+  keybox.value=''
+  message.textContent='口令正确，正在进入…'
+  await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))
+  document.open()
+  document.write(new TextDecoder().decode(html))
+  document.close()
+ }catch(err){go.disabled=false;message.className='bad';message.textContent=err instanceof TypeError?'下载中断，请换网络后重试。':err.message}
+}
+</script>
+</body></html>

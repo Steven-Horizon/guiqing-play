@@ -1,0 +1,270 @@
+MIT License
+
+Copyright (c) 2025 Leonardo Soares Gonçalves
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MIT License
+
+Copyright (c) 2026 Christian Ortiz (Cortiz)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MIT License
+
+Copyright 2010-2024 Three.js Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Additional V23 assets
+KayKit Adventurers by Kay Lousberg (CC0) - Mage, Rogue and textures
+https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
+See libs/KayKit-LICENSE.txt.
+V28 uses the supplied Rogue model as the common greeter and resident base.
+Adapted in bake28.cjs and citizens28.js. Mesh selection, simplified face, new limb rig, wardrobe and shading.
+Field recordings, public domain per individual Wikimedia Commons files
+Waves - Dsw4 (shore23.ogg, trimmed)
+https://commons.wikimedia.org/wiki/File:Waves.ogg
+Birds forest - Barracuda1983
+https://commons.wikimedia.org/wiki/File:Birds_forest.ogg
+Parovoz sound - Alex Alex Lep
+https://commons.wikimedia.org/wiki/File:Parovoz_sound.ogg
+
+V28 field recordings (embedded in offline game)
+M70.ogg, Johannes Maximilian, https://commons.wikimedia.org/wiki/File:M70.ogg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ . Unmodified recording in motor28.ogg. Live crossfade and speed adaptation under the same license.
+Стук колёс поезда.ogg, Ural-66, https://commons.wikimedia.org/wiki/File:Стук_колёс_поезда.ogg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/ . rail28.ogg and metal28.ogg are separate edited and equalised excerpts from this field recording.
+Thunder.ogg, Bidgee, https://commons.wikimedia.org/wiki/File:Thunder.ogg
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ . sky28.ogg limited and re-encoded.
+
+Additional V28 field recordings from Freesound. The following audio assets are CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- craigsmith (USC optical sound collection), G47-05-Steam Engine Train.wav. https://freesound.org/people/craigsmith/sounds/438754/ . idle28.ogg, 8.78 s excerpt, filtered and re-encoded.
+- birdOfTheNorth, single steam train chuff. https://freesound.org/people/birdOfTheNorth/sounds/623817/ . Original field recording by Keith Peter, https://freesound.org/people/keithpeter/sounds/125211/ . chuff28.ogg, shortened tail, mono conversion.
+- qubodup, Car Honk. https://freesound.org/people/qubodup/sounds/185479/ . carhorn28.ogg, gain adjusted, faded and converted to mono.
+- schaarsen, sfx nebelhorn.mp3. https://freesound.org/people/schaarsen/sounds/69663/ . foghorn28.ogg, 2.44 s excerpt, faded, mono conversion.
+- nomadas, River boat with outboard engine (at changing speeds). https://freesound.org/people/nomadas/sounds/690160/ . riverboat28.ogg, 10.19 s excerpt, filtered, mono conversion.
+
+V29 nonmusical field recordings from Freesound, all CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+soundrecorder7, Light Rain, https://freesound.org/people/soundrecorder7/sounds/167034/ . rain29.ogg, 0.54 s to 25.17 s, stereo high-pass, EQ and gain.
+xkeril, Light rain on roof, https://freesound.org/people/xkeril/sounds/669484/ . roof29.ogg, 22.50 s to 32.33 s, high-pass, EQ and gain.
+relwin, d_s478_idlesteamhiss.wav, https://freesound.org/people/relwin/sounds/686057/ . valve29.ogg, 27.88 s to 30.74 s, filtered and faded isolated steam only.
+Heigh-hoo, tram_hiroshima.wav, https://freesound.org/people/Heigh-hoo/sounds/25824/ . brake29.ogg, 5.17 s to 8.77 s, rail brake excerpt before voices, EQ and fades.
+Edited from public HQ previews, converted to Ogg Vorbis for offline use. No music or voiceover.
+
+V30 world lettering
+Guiqing Field Notes Regular. Subset of Xiaolai Regular v3.126, renamed and packaged as WOFF under SIL OFL 1.1.
+https://github.com/lxgw/kose-font/releases/tag/v3.126
+Copyright 2020-2024 LXGW (https://github.com/lxgw/kose-font)
+Copyright 2014 Nozomi Seto (https://ja.osdn.net/projects/setofont/)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+V30 nonmusical footstep recordings
+Footsteps on different surfaces, mastered by congusbongus. CC BY 3.0. Selected, unmodified individual Ogg recordings.
+https://opengameart.org/content/footsteps-on-different-surfaces
+https://creativecommons.org/licenses/by/3.0/
+
+grass: Derived from footstep-grass.wav by swuing
+https://freesound.org/people/swuing/sounds/38874/
+
+http://creativecommons.org/licenses/by/3.0/
+
+wood: Derived from footstep-wood.wav by swuing
+https://freesound.org/people/swuing/sounds/38876/
+
+http://creativecommons.org/licenses/by/3.0/
+
+boots: Derived from footstep-concrete.wav by swuing
+http://www.freesound.org/people/swuing/sounds/38873/
+
+http://creativecommons.org/licenses/by/3.0/
+
+gravel: Derived from Pack: Gravel Footsteps by Ali_6868
+https://freesound.org/people/Ali_6868/packs/21608/
+
+https://creativecommons.org/publicdomain/zero/1.0/
+
+metal: Derived from fboots on aluminum ladder 01 by Eelke
+https://freesound.org/people/Eelke/sounds/462598/
+
+http://creativecommons.org/licenses/by/3.0/
+
+water: Derived from Water Footsteps by EminYILDIRIM
+https://freesound.org/people/EminYILDIRIM/sounds/608663/
+
+And footstep-concrete.wav by swuing
+http://www.freesound.org/people/swuing/sounds/38873/
+
+http://creativecommons.org/licenses/by/3.0/
+
+Field recordings from Freesound, CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Edited to four single steps each, mono, low rumble cut, level adjustment, short fades, Ogg Vorbis.
+sand: felix.blume, Footsteps wearing sneakers and jeans walking on dry sand in the desert, https://freesound.org/people/felix.blume/sounds/705743/
+snow: xkeril, Footsteps on snow (clean), https://freesound.org/people/xkeril/sounds/611277/
+dirt: aglinder, Footsteps Dirt 02, https://freesound.org/people/aglinder/sounds/264474/
+
+V31 attribution notes (these notes cover the source package and the two separate builds).
+Three.js r164 and example modules incl. OrbitControls & BufferGeometryUtils: https://github.com/mrdoob/three.js/tree/r164
+Rendering references / components per world.js:
+Leonardo Soares Gonçalves, https://github.com/leoawen/fluffytree-threejs
+Christian Ortiz (Cortiz), https://github.com/cortiz2894/stylized-components
+The preceding MIT notices are retained. KayKit Rogue is the source of the avatar meshes, not an original character mesh by the entrant.
+
+Standard game: M70.ogg in motor28.ogg, CC BY-SA 4.0, as documented above. 
+Screening build only: engine31.ogg replaces motor28.ogg. "car idle", seth-m, 2002 Mini Cooper field recording,
+https://freesound.org/people/seth-m/sounds/269771/  CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+HQ MP3 preview, -12.2 dB gain, Ogg Vorbis conversion, loop crossfade and live pitch variation in the game.
+All other in-game sounds are the same in both editions. No soundtrack is included.
+
+The V30 notes above reproduce the license chain listed by the OpenGameArt footstep collection. Credit its master as CC BY 3.0.
+The CURRENT upstream pages also display CC BY 4.0 for the following source recordings.
+Preserve both notices and the upstream links. No endorsement is implied.
+https://creativecommons.org/licenses/by/4.0/
+- swuing, footstep-grass.wav, footstep-wood.wav, footstep-concrete.wav (also in water)
+https://freesound.org/people/swuing/sounds/38874/
+https://freesound.org/people/swuing/sounds/38876/
+https://freesound.org/people/swuing/sounds/38873/
+- Eelke, boots on aluminum ladder 01, https://freesound.org/people/Eelke/sounds/462598/
+- EminYILDIRIM, Water Footsteps, https://freesound.org/people/EminYILDIRIM/sounds/608663/
+Selections of the mastered collection are played individually with level and rate changes at runtime.
+
