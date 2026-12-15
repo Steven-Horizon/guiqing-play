@@ -271,6 +271,7 @@ Selections of the mastered collection are played individually with level and rat
 
 
 Additional field recordings, 2026-12-15.
+- Borgory, Soft Wind in the Trees - Leaves rustle, https://freesound.org/people/Borgory/sounds/751473/ . CC0 1.0. wind34.mp3, edited 52 s excerpt, high and low pass, level normalization, mono MP3 and loop crossfade.
 - avphillips, Herring Gull, Long Island, September 1999. https://commons.wikimedia.org/wiki/File:Gull_1.ogg . Public domain, as declared by its creator. gull32.mp3, 180 Hz high pass filter, -5 dB, mono, 32 kHz.
 - Fg2, sound of flowing water. https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Public domain, as declared by its creator. water32.mp3, 82 Hz high pass filter, stereo, 44.1 kHz.
 The hosted and LAN editions convert the field and footstep recordings listed above to MP3 for mobile compatibility, retaining author and license notices. The boat engine is nomadas's CC0 river boat recording. No music is included.
