@@ -2,7 +2,8 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#b4dae5"><meta name="referrer" content="no-referrer">
-<title>归晴 · 自由世界</title>
+<title>归晴 · 漫游世界</title>
+<link rel="icon" href="data:,">
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:linear-gradient(#94c7df 0%,#d6e7df 40%,#ffe5b7 76%);color:#133f37;font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif;padding:22px 16px 50px}
 .land{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
@@ -24,7 +25,7 @@ input{padding:14px 12px;cursor:text;flex:1;min-width:0;outline:0;letter-spacing:
 #message{display:block;min-height:1.6em;margin:12px 0 0;text-align:center;font-size:13px;color:#576b57}
 #message.bad{color:#ac4431}
 footer{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:0;right:0;font-size:12px;text-align:center;color:#f7f6d6;text-shadow:0 1px 5px #1e503b}
-@media(max-height:500px){main{padding:18px 24px}h1{font-size:37px;margin:0}.mark{width:36px;height:36px}.top{float:right;flex-direction:row-reverse;gap:5px}p{margin-bottom:10px}body{padding:15px}footer{display:none}}
+@media(max-height:500px){main{padding:18px 24px}h1{font-size:37px;margin:0}.mark{width:36px;height:36px}.top{float:right;font-size:0;letter-spacing:0}h1 span{white-space:nowrap}p{margin-bottom:10px}body{padding:15px}footer{display:none}}
 </style></head>
 <body>
 <svg class="land" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -50,12 +51,12 @@ footer{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:0;right:
 </svg>
 <main>
 <div class="top">山谷邮驿　/　好友试玩<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#c76b47" stroke-dasharray="3 3" stroke-width="3"/><circle cx="32" cy="32" r="24" fill="none" stroke="#c76b47" stroke-width="1.5"/><path fill="none" stroke="#c76b47" stroke-width="2" stroke-linejoin="round" d="M15 42L26 25L34 37L41 29L51 42ZM16 46H48"/><circle cx="38" cy="20" r="5" fill="#d98153"/></svg></div>
-<h1>归晴 <span>自由世界</span></h1>
+<h1>归晴 <span>漫游世界</span></h1>
 <p>从山谷出发，沿着铁道去看海。</p>
 <form id="gate"><label for="pass">试玩口令</label><div class="line"><input id="pass" type="password" autocomplete="off" enterkeyhint="go" autocapitalize="none" spellcheck="false" placeholder="输入朋友发来的口令" required maxlength="72"><button id="eye" type="button" aria-label="显示口令">显示</button></div>
 <button id="go">进入山谷　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 5.9 MB。</output></form>
 </main>
-<footer>归晴　·　自由世界</footer>
+<footer>归晴　·　漫游世界</footer>
 <script>
 const el=id=>document.getElementById(id),keybox=el('pass'),message=el('message'),go=el('go')
 el('eye').onclick=()=>{let show=keybox.type==='password';keybox.type=show?'text':'password';el('eye').textContent=show?'隐藏':'显示';el('eye').setAttribute('aria-label',el('eye').textContent+'口令')}
@@ -65,7 +66,7 @@ el('gate').onsubmit=async e=>{
  go.disabled=true;message.className='';message.textContent='正在载入山谷…'
  try{
   if(!window.crypto?.subtle)throw Error('请用系统浏览器通过 HTTPS 打开链接。')
-  const resp=await fetch('./valley.bin?v=dde334128527',{credentials:'omit'})
+  const resp=await fetch('./valley.bin?v=7b81edc0e68c',{credentials:'omit'})
   if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
   const pack=new Uint8Array(await resp.arrayBuffer())
   const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(keybox.value.trim().replace(/[\s-]/g,'').toUpperCase()),'PBKDF2',false,['deriveKey'])

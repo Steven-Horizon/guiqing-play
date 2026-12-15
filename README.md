@@ -1,4 +1,4 @@
-# 归晴 · 自由世界
+# 归晴 · 漫游世界
 
 [进入好友试玩页](https://steven-horizon.github.io/guiqing-play/)
 
