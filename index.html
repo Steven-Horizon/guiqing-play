@@ -5,7 +5,7 @@
 <title>归晴 · 漫游世界</title>
 <link rel="icon" href="data:,">
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:linear-gradient(#94c7df 0%,#d6e7df 40%,#ffe5b7 76%);color:#133f37;font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif;padding:22px 16px 50px}
+*{box-sizing:border-box;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}input,textarea{-webkit-touch-callout:default;-webkit-user-select:text;user-select:text}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:linear-gradient(#94c7df 0%,#d6e7df 40%,#ffe5b7 76%);color:#133f37;font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif;padding:22px 16px 50px}
 .land{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
 main{width:min(394px,100%);box-shadow:0 20px 100px #0b342539,0 1px 0 #fff inset;border:1px solid #fff7e9bd;background:#fffdf2f5;border-radius:30px;padding:clamp(22px,5vh,34px) 28px 22px}
 .top{display:flex;align-items:center;justify-content:space-between;font-size:13px;letter-spacing:.17em;color:#426656}
@@ -54,7 +54,7 @@ footer{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:0;right:
 <h1>归晴 <span>漫游世界</span></h1>
 <p>从山谷出发，沿着铁道去看海。</p>
 <form id="gate"><label for="pass">试玩口令</label><div class="line"><input id="pass" type="password" autocomplete="off" enterkeyhint="go" autocapitalize="none" spellcheck="false" placeholder="输入朋友发来的口令" required maxlength="72"><button id="eye" type="button" aria-label="显示口令">显示</button></div>
-<button id="go">进入山谷　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 6.0 MB。</output></form>
+<button id="go">进入山谷　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 7.0 MB。</output></form>
 </main>
 <footer>归晴　·　漫游世界</footer>
 <script>
@@ -66,7 +66,7 @@ el('gate').onsubmit=async e=>{
  go.disabled=true;message.className='';message.textContent='正在载入山谷…'
  try{
   if(!window.crypto?.subtle)throw Error('请用系统浏览器通过 HTTPS 打开链接。')
-  const resp=await fetch('./valley.bin?v=ca8c5127e028',{credentials:'omit'})
+  const resp=await fetch('./valley.bin?v=3469e4c003b1',{credentials:'omit'})
   if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
   const pack=new Uint8Array(await resp.arrayBuffer())
   const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(keybox.value.trim().replace(/[\s-]/g,'').toUpperCase()),'PBKDF2',false,['deriveKey'])

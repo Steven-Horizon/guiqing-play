@@ -254,6 +254,7 @@ Standard game: M70.ogg in motor28.ogg, CC BY-SA 4.0, as documented above.
 Screening build only: engine31.ogg replaces motor28.ogg. "car idle", seth-m, 2002 Mini Cooper field recording,
 https://freesound.org/people/seth-m/sounds/269771/  CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
 HQ MP3 preview, -12.2 dB gain, Ogg Vorbis conversion, loop crossfade and live pitch variation in the game.
+Mobile and screening builds prefer car32.mp3, the same CC0 recording with high-pass filtering, midrange EQ, gain and peak limiting, encoded as MP3 for phone speakers. engine31.ogg remains a fallback.
 All other in-game sounds are the same in both editions. No soundtrack is included.
 
 The V30 notes above reproduce the license chain listed by the OpenGameArt footstep collection. Credit its master as CC BY 3.0.
@@ -268,6 +269,11 @@ https://freesound.org/people/swuing/sounds/38873/
 - EminYILDIRIM, Water Footsteps, https://freesound.org/people/EminYILDIRIM/sounds/608663/
 Selections of the mastered collection are played individually with level and rate changes at runtime.
 
+
+Additional field recordings, 2026-12-15.
+- avphillips, Herring Gull, Long Island, September 1999. https://commons.wikimedia.org/wiki/File:Gull_1.ogg . Public domain, as declared by its creator. gull32.mp3, 180 Hz high pass filter, -5 dB, mono, 32 kHz.
+- Fg2, sound of flowing water. https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Public domain, as declared by its creator. water32.mp3, 82 Hz high pass filter, stereo, 44.1 kHz.
+The hosted and LAN editions convert the field and footstep recordings listed above to MP3 for mobile compatibility, retaining author and license notices. The boat engine is nomadas's CC0 river boat recording. No music is included.
 
 GitHub Pages edition only. PeerJS v1.5.5, https://github.com/peers/peerjs/tree/v1.5.5 .
 Copyright (c) 2015 Michelle Bu and Eric Zhang, http://peerjs.com
