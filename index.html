@@ -66,7 +66,7 @@ el('gate').onsubmit=async e=>{
  go.disabled=true;message.className='';message.textContent='正在载入山谷…'
  try{
   if(!window.crypto?.subtle)throw Error('请用系统浏览器通过 HTTPS 打开链接。')
-  const resp=await fetch('./valley.bin?v=4d48637f396e',{credentials:'omit'})
+  const resp=await fetch('./valley.bin?v=eea2c7f6f0fc',{credentials:'omit'})
   if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
   const pack=new Uint8Array(await resp.arrayBuffer())
   const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(keybox.value.trim().replace(/[\s-]/g,'').toUpperCase()),'PBKDF2',false,['deriveKey'])
