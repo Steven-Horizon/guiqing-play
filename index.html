@@ -54,26 +54,53 @@ footer{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:0;right:
 <h1>归晴 <span>漫游世界</span></h1>
 <p>从山谷出发，沿着铁道去看海。</p>
 <form id="gate"><label for="pass">试玩邀请码</label><div class="line"><input id="pass" type="password" autocomplete="off" enterkeyhint="go" autocapitalize="none" spellcheck="false" placeholder="输入朋友发来的口令" required maxlength="72"><button id="eye" type="button" aria-label="显示口令">显示</button></div>
-<button id="go">进入主页　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 15.9 MB。</output></form>
+<button id="go">进入主页　→</button><output id="message" aria-live="polite">建议横屏游玩，首次加载约 9.7 MB。</output></form>
 </main>
 <footer>归晴　·　漫游世界</footer>
 <script>
 const el=id=>document.getElementById(id),keybox=el('pass'),message=el('message'),go=el('go')
 el('eye').onclick=()=>{let show=keybox.type==='password';keybox.type=show?'text':'password';el('eye').textContent=show?'隐藏':'显示';el('eye').setAttribute('aria-label',el('eye').textContent+'口令')}
+// Only the encrypted bytes are cached. Start when the player enters a code.
+let download,received=0
+function fetchGame82(){
+ if(!download)download=(async()=>{
+  const resp=await fetch('./valley.bin?v=950920c39858',{credentials:'omit',cache:'force-cache'})
+  if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
+  const length=Number(resp.headers.get('content-length'))
+  if(!resp.body||!length)return new Uint8Array(await resp.arrayBuffer())
+  const reader=resp.body.getReader(),chunks=[]
+  received=0
+  for(;;){
+   const {done,value}=await reader.read()
+   if(done)break
+   chunks.push(value);received+=value.byteLength
+   if(go.disabled)message.textContent='正在载入山谷　'+Math.min(100,Math.floor(100*received/length))+'%'
+  }
+  const pack=new Uint8Array(received)
+  let offset=0
+  for(const part of chunks){pack.set(part,offset);offset+=part.length}
+  return pack
+ })().catch(e=>{download=null;throw e})
+ return download
+}
+keybox.addEventListener('input',()=>{if(keybox.value)fetchGame82().catch(()=>{})})
 el('gate').onsubmit=async e=>{
  e.preventDefault()
  if(go.disabled)return
  go.disabled=true;message.className='';message.textContent='正在载入山谷…'
  try{
   if(!window.crypto?.subtle)throw Error('请用系统浏览器通过 HTTPS 打开链接。')
-  const resp=await fetch('./valley.bin?v=119267ecbfb5',{credentials:'omit'})
-  if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
-  const pack=new Uint8Array(await resp.arrayBuffer())
+  const pack=await fetchGame82()
+  message.textContent='正在验证口令…'
   const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(keybox.value.trim().replace(/[\s-]/g,'').toUpperCase()),'PBKDF2',false,['deriveKey'])
   const k=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:pack.slice(0,16),iterations:600000},secret,{name:'AES-GCM',length:256},false,['decrypt'])
   let html
-  try{html=await crypto.subtle.decrypt({name:'AES-GCM',iv:pack.slice(16,28)},k,pack.slice(28))}
+  try{html=await crypto.subtle.decrypt({name:'AES-GCM',iv:pack.slice(16,28)},k,pack.subarray(28))}
   catch{throw Error('口令不对或文件未完整载入，请重试。')}
+  if(new Uint8Array(html,0,2)[0]===31){
+   html=await new Response(new Blob([html]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()
+  }
+  download=null
   keybox.value=''
   message.textContent='口令正确，正在进入…'
   await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))
