@@ -64,7 +64,7 @@ el('eye').onclick=()=>{let show=keybox.type==='password';keybox.type=show?'text'
 let download,received=0
 function fetchGame82(){
  if(!download)download=(async()=>{
-  const resp=await fetch('./valley.bin?v=a99eac6fbffe',{credentials:'omit',cache:'force-cache'})
+  const resp=await fetch('./valley.bin?v=fd340a84e2af',{credentials:'omit',cache:'force-cache'})
   if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
   const length=Number(resp.headers.get('content-length'))
   if(!resp.body||!length)return new Uint8Array(await resp.arrayBuffer())
