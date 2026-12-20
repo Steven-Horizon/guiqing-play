@@ -65,20 +65,25 @@ let download,received=0
 const MB=b=>(b/1048576).toFixed(1)
 function fetchGame82(){
  if(!download)download=(async()=>{
-  const resp=await fetch('./valley.bin?v=6d49d2f4986f',{credentials:'omit',cache:'force-cache'})
+  const resp=await fetch('./valley.bin?v=74aee621d006',{credentials:'omit',cache:'force-cache'})
   if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
   const length=Number(resp.headers.get('content-length'))
   const paint=t=>{if(go.disabled)message.textContent=t}
   paint('正在连接山谷…')
   if(!resp.body||!length)return new Uint8Array(await resp.arrayBuffer())
-  const reader=resp.body.getReader(),chunks=[]
+  const reader=resp.body.getReader()
+  let pack=new Uint8Array(length)
   received=0
   const t0=performance.now();let last=0
   paint('正在载入山谷　0%')
   for(;;){
    const {done,value}=await reader.read()
    if(done)break
-   chunks.push(value);received+=value.byteLength
+   if(received+value.byteLength>pack.length){
+    const larger=new Uint8Array(Math.max(received+value.byteLength,pack.length*2))
+    larger.set(pack);pack=larger
+   }
+   pack.set(value,received);received+=value.byteLength
    const now=performance.now()
    if(now-last>400){
     last=now
@@ -92,10 +97,7 @@ function fetchGame82(){
     paint(t)
    }
   }
-  const pack=new Uint8Array(received)
-  let offset=0
-  for(const part of chunks){pack.set(part,offset);offset+=part.length}
-  return pack
+  return pack.subarray(0,received)
  })().catch(e=>{download=null;throw e})
  return download
 }
