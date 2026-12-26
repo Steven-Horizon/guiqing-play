@@ -65,7 +65,7 @@ let download,received=0
 const MB=b=>(b/1048576).toFixed(1)
 function fetchGame82(){
  if(!download)download=(async()=>{
-  const resp=await fetch('./valley.bin?v=207ce8a85b0a',{credentials:'omit',cache:'force-cache'})
+  const resp=await fetch('./valley.bin?v=3758e79ce7f2',{credentials:'omit',cache:'force-cache'})
   if(!resp.ok)throw Error('游戏暂时未能加载，请稍后重试。')
   const length=Number(resp.headers.get('content-length'))
   const paint=t=>{if(go.disabled)message.textContent=t}
