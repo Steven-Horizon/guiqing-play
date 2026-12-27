@@ -1,0 +1,15 @@
+归晴 · 四时有伴　漫游配乐
+六首原创器乐小品
+
+valley.mp3　山谷《窗边的信》　小竖琴、钢琴、拨弦琴
+city.mp3　澜钟城《石阶午后》　单簧管、钢琴、大提琴拨弦
+coast.mp3　滨海《潮落见沙》　马林巴、竖琴、钢琴
+forest.mp3　北岭 · 悬杉里《林间半晌》　长笛、拨弦琴、竖琴
+lake.mp3　南湖 · 苇渡《芦叶小舟》　越南筝、小竖琴、钢琴
+summit.mp3　云脊 · 雪岭《向阳坡》　钢琴、竖琴、长笛
+
+实录单音采样由以下两个 CC0 乐器库提供。音符、配器与混音为本次制作。
+Versilian Community Sample Library (VCSL)   https://github.com/sgossner/VCSL
+Versilian Studios Chamber Orchestra 2 Community Edition (VSCO 2 CE)   https://github.com/sgossner/VSCO-2-CE
+CC0 1.0   https://creativecommons.org/publicdomain/zero/1.0/
+
